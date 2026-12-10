@@ -2,4 +2,163 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    color: rgba(255, 255, 255, 0.90);
+}
+
+body {
+    background-color: #030013;
+}
+
+p {
+    color: rgba(255, 255, 255, 0.80);
+}
+
+/* Padrão de divs com display flex */
+.divFlex {
+    display: flex;
+    width: 1500px;
+    max-width: 90%;
+    margin: auto;
+    align-items: center;
+}
+
+#bannerInicial {
+    background-image: url(../imagens/background.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.divPrincipal {
+    gap: 3%;
+}
+
+.divPrincipalEsquerda {
+    width: 49%;
+}
+
+.divPrincipalDireita {
+    width: 49%;
+}
+
+.logotipo {
+    width: 60px;
+    opacity: .8;
+    transition: all .3s;
+}
+
+.logotipo:hover {
+    opacity: 1;
+}
+
+.divPrincipalEsquerda h1 {
+    font-size: 7.8vw;
+}
+
+.divPrincipalEsquerda h2 {
+    font-size: 1.3vw;
+    letter-spacing: 1.3vw;
+    font-weight: 400;
+    margin-top: -16px;
+}
+
+.divPrincipalEsquerda P {
+    font-size: 18px;
+    padding: 26px 0px 38px;
+    line-height: 28px;
+}
+
+.divInicialBotoes {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+button {
+    transition: all .3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+.botaoPrimario {
+    background: linear-gradient(130deg, #9300D1, #470F9D);
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+    font-family: "Clash Display";
+    font-weight: 400;
+    letter-spacing: 1px;
+    padding: 20px 34px;
+}
+
+.botaoSecundario {
+    background-color: rgba(255, 255, 255, 0.144);
+    border: none;
+}
+
+.botaoSeta img {
+    width: 16px;
+}
+
+.botaoSeta {
+    padding: 20px;
+    border-radius: 16px;
+}
+
+.botaoSeta:hover {
+    background-color: rgba(255, 255, 255, 0.171);
+}
+
+.divPrincipalDireita iframe {
+    width: 100%;
+    aspect-ratio: 16/9;
+    border-radius: 30px;
+    border: none;
+}
+
+#beneficio {
+    padding: 90px 0px 120px;
+}
+
+.divBeneficio {
+    flex-wrap: wrap;
+    gap: 2%;
+}
+
+.divBeneficio h2 {
+    width: 100%;
+    font-size: 4.3vw;
+    text-align: center;
+    padding-bottom: 60px;
+}
+
+.cards {
+    width: 31%;
+    background: linear-gradient(130deg, rgba(255, 255, 255, 0.199), rgba(255, 255, 255, 0.034));
+    padding: 28px 40px;
+    border-radius: 30px;
+    margin-bottom: 2%;
+    border: 2px solid rgba(255, 255, 255, 0.170) ;
+    border-right: 0;
+    border-bottom: 0;
+}
+
+.iconeAnimado {
+    margin-left: auto;
+    width: max-content;
+}
+
+.cards h3 {
+    font-size: 26px;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+.cards p {
+    font-size: 14px;
 }
