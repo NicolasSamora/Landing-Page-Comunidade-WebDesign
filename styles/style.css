@@ -11,6 +11,7 @@ body {
 
 p {
     color: rgba(255, 255, 255, 0.80);
+    line-height: 24px;
 }
 
 /* Padrão de divs com display flex */
@@ -22,6 +23,7 @@ p {
     align-items: center;
 }
 
+/* BANNER INICIAL */
 #bannerInicial {
     background-image: url(../imagens/background.png);
     background-position: center;
@@ -32,8 +34,9 @@ p {
     align-items: center;
 }
 
+/* PRIMEIRA SESSÃO */
 .divPrincipal {
-    gap: 3%;
+    gap: 4%;
 }
 
 .divPrincipalEsquerda {
@@ -78,7 +81,7 @@ p {
 }
 
 button {
-    transition: all .3s;
+    transition: all .5s;
 }
 
 button:hover {
@@ -94,6 +97,10 @@ button:hover {
     font-weight: 400;
     letter-spacing: 1px;
     padding: 20px 34px;
+}
+
+.botaoPrimario:hover {
+    background: linear-gradient(130deg, #b300ff, #6701ff);
 }
 
 .botaoSecundario {
@@ -120,7 +127,9 @@ button:hover {
     border-radius: 30px;
     border: none;
 }
+/* FIM - PRIMEIRA SESSÃO */
 
+/* SEGUNDA SESSÃO */
 #beneficio {
     padding: 90px 0px 120px;
 }
@@ -157,8 +166,71 @@ button:hover {
     font-size: 26px;
     font-weight: 500;
     letter-spacing: 1px;
+    margin-top: -8px;
 }
 
 .cards p {
     font-size: 14px;
+}
+/* FIM - SEGUNDA SESSÃO */
+
+/* SESSÃO FAIXA */
+#faixa {
+    background: linear-gradient(130deg, #9300D1, #470F9D);
+    padding: 40px 0px;
+}
+
+.divFaixa {
+    flex-direction: column;
+    align-items: start;
+}
+
+.divFaixa h2 {
+    font-size: 4.3vw;
+    padding-bottom: 16px;
+}
+/* FIM - SESSÃO FAIXA */
+
+/* SESSÃO O QUE VOCÊ APRENDERÁ? */
+#aprender {
+    padding: 160px 0px;
+}
+
+.divAprender {
+    align-items: start;
+    position: relative;
+    gap: 10%;
+}
+
+.divAprenderEsquerda {
+    position: sticky;
+    top: 24vh;
+}
+
+.divAprenderEsquerda h2 {
+    font-size: 4.3vw;
+}
+
+.divAprenderEsquerda p {
+    font-size: 16px;
+    padding: 26px 0px 38px;
+    line-height: 28px;
+}
+
+.divAprenderDireita .cards {
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+.divAprenderDireita .cards h3 {
+    padding-bottom: 4px;
+    
+}
+
+.iconeAnimadoDegrade {
+    width: max-content;
+    margin-left: auto;
+    background: linear-gradient(130deg, #9300D1, #470F9D);
+    padding: 12px;
+    border-radius: 24px;
 }
