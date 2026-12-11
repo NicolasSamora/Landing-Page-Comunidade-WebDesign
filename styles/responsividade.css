@@ -1,0 +1,126 @@
+@media (max-width: 1115px) {
+
+    #bannerInicial {
+        height: auto;
+        padding: 100px 0px 0px;
+        background-position: top;
+    }
+
+    .divPrincipal {
+        flex-direction: column;
+    }
+
+    .divPrincipalEsquerda {
+        width: 100%;
+        padding-top: 20px;
+    }
+
+    .divPrincipalEsquerda h1 {
+        font-size: 16vw;
+    }
+
+    .divPrincipalEsquerda h2 {
+        font-size: 3vw;
+        letter-spacing: 2.4vw;
+    }
+
+    .divInicialBotoes {
+        padding-bottom: 80px;
+    }
+
+    .divPrincipalDireita {
+        width: 100%;
+    }
+
+    .divBeneficio {
+        justify-content: space-between;
+    }
+
+    .divBeneficio h2 {
+        font-size: 8vw;
+    }
+
+    .divBeneficio .cards {
+        width: 48%;
+        margin-bottom: 4%;
+    }
+
+    .divAprender{
+        flex-direction: column;
+        
+    }
+
+    .divAprenderEsquerda {
+        top: auto;
+        padding-bottom: 60px;
+    }
+
+    .divAprenderEsquerda h2 {
+        font-size: 8vw;
+    }
+}
+
+@media (max-width: 774px) {
+
+    #bannerInicial {
+        background-position: center;
+    }
+
+    .divPrincipalEsquerda h2 {
+        margin-top: -4px;
+        font-size: 4vw;
+        letter-spacing: 1.7vw;
+        text-align: center;
+    }
+
+    .divPrincipalEsquerda p {
+        padding: 16px 0px 28px;
+        font-size: 16px;
+    }
+
+    .divInicialBotoes {
+        padding-bottom: 60px;
+    }
+
+    .botaoSeta {
+        display: none;
+    }
+
+    .botaoPrimario {
+        width: 100%;
+    }
+
+    #beneficio {
+        padding-bottom: 90px;
+    }
+
+    .divBeneficio h2 {
+        font-size: 12vw;
+    }
+
+    .divBeneficio .cards {
+        width: 100%;
+        margin-bottom: 40px;
+    }
+
+    .divFaixa h2 {
+        font-weight: 500;
+        font-size: 6vw;
+    }
+
+    .cards h3 {
+        font-size: 28px;
+    }
+
+    #aprender {
+        padding-top: 90px;
+    }
+
+    .divAprenderEsquerda h2 {
+        font-size: 12vw;
+    }
+
+    .divAprenderEsquerda p {
+        padding: 16px 0px 28px;
+    }
+}
